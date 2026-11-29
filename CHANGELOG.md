@@ -1,5 +1,15 @@
 # Changelog
 
+## 0.3.14 — 2026-11-29
+
+### Changed
+
+- **`DText as="sentence"` is `text-base`**, no longer `text-lg`: an example
+  sentence now sits at its translation's size (`body`), set apart by the
+  display face's italic alone (`font-display text-base italic leading-snug`).
+  Tandemic's native app made the same change (tandemic#986). Every
+  `sentence` renders 2px smaller; nothing else changes.
+
 ## 0.3.13 — 2026-11-12
 
 ### Fixed
