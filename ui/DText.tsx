@@ -72,11 +72,11 @@ export const dTextVariants = cva("", {
         "text-xs font-medium",
       kicker:
         "text-base font-display italic uppercase tracking-wider",
-      // An example sentence shown as reading text, not as a note: larger than
-      // `caption`, in the display face, with a line height that keeps a
-      // wrapped sentence's lines together.
+      // An example sentence shown as reading text, not as a note: at its
+      // translation's size (`body`), set apart by the display face's italic,
+      // with a line height that keeps a wrapped sentence's lines together.
       sentence:
-        "font-display text-lg italic leading-snug",
+        "font-display text-base italic leading-snug",
     },
     variant: {
       default: "text-foreground",
